@@ -1,0 +1,17 @@
+{
+  "name": "circlintel-cia",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Circlintel CIA — Intelligence Network OS (Cloudflare Workers edition)",
+  "type": "module",
+  "scripts": {
+    "dev": "wrangler dev",
+    "deploy": "wrangler deploy"
+  },
+  "dependencies": {
+    "hono": "4.12.29"
+  },
+  "devDependencies": {
+    "wrangler": "3.114.17"
+  }
+}
