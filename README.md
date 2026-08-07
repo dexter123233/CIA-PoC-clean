@@ -39,3 +39,4 @@ same-origin SPA works out of the box).
 ## Documentation
 
 - [Architecture](docs/ARCHITECTURE.md) — overview, screen wireframe, architecture diagram, view map, global state, and AI integration (client + backend proxy).
+# Clean repo Fri Aug  7 05:59:19 AM IST 2026
